@@ -19,7 +19,7 @@ const generateReview = async (req, res) => {
     }
 
     const model = genAI.getGenerativeModel({ 
-        model: "gemini-4-hydrogen",
+        model: "gemini-3.5-flash-lite",
         generationConfig: { temperature: 0.9 }
     });
 
